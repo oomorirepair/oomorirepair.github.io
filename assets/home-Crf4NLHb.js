@@ -1,1 +1,0 @@
-import{w as o,p as t}from"./chunk-UIGDSWPH-C1WI0XnH.js";import{H as m}from"./HomePage-1As7Dbe1.js";import{h as r}from"./seo-BptTz8ri.js";import"./LocalizedHomePage-DvkoEl-R.js";function i({}){return r("ja")}const f=o(function(){return t.jsx(m,{})});export{f as default,i as meta};
