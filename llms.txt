@@ -1,0 +1,49 @@
+# スマホ修理センター大森店 (SMARTPHONE REPAIR CENTER OMORI)
+
+> 東京都大田区大森のスマートフォン・タブレット・スマートウォッチ・ゲーム機修理店です。店舗での修理相談と日本全国からの郵送修理相談を受け付けています。
+
+- 運営: 合同会社Sumaho Station
+- 所在地: 〒143-0016 東京都大田区大森北1丁目11-5 共和七番館 Be's 館 1F
+- アクセス: JR大森駅中央東口から徒歩1分
+- 営業時間: 毎日 10:00–19:00
+- 電話: 03-5763-5578
+- 対応機器: iPhone、iPad、Android、Apple Watch、Nintendo Switch等。機種・症状・部品の在庫によって対応可否は異なります。
+- 修理相談: 画面割れ、表示・タッチ不良、バッテリー、充電不良、背面、カメラ、水没、基板等。修理前に店頭または公式窓口で料金と対応可否をご確認ください。
+- 独立系修理店です。メーカーによる正規修理ではありません。最新の料金、保証条件、所要時間は公式の各ページを参照してください。
+
+## 修理サービス / Repair services
+
+- [公式ホームページ・機種別修理料金](https://sumahostation.com/#pricing): 価格表と対応機種。
+- [iPhone画面修理](https://sumahostation.com/services/iphone-screen/): 画面割れ、液晶・タッチ不良、LCD/OLEDの選択肢。
+- [iPhoneバッテリー交換](https://sumahostation.com/services/iphone-battery/): 電池交換の案内。
+- [Google Pixel 画面修理](https://sumahostation.com/services/pixel-screen/): Pixelシリーズの画面修理相談。
+- [iPad修理](https://sumahostation.com/services/ipad-repair/): タブレットの修理相談。
+- [全国郵送修理](https://sumahostation.com/services/mail-in-repair/): 発送前の相談と郵送修理の流れ。
+- [蒲田周辺からの修理案内](https://sumahostation.com/services/kamata-repair/): 大森の店舗へのアクセス・修理案内。
+- [来店予約](https://yoyaku.sumahostation.com/): 店舗確認後に予約確定。
+
+## Languages / 言語
+
+- [日本語](https://sumahostation.com/)
+- [English](https://sumahostation.com/en/)
+- [简体中文](https://sumahostation.com/zh-CN/)
+- [繁體中文](https://sumahostation.com/zh-TW/)
+- [한국어](https://sumahostation.com/ko/)
+- [Tiếng Việt](https://sumahostation.com/vi/)
+- [नेपाली](https://sumahostation.com/ne/)
+- [Filipino](https://sumahostation.com/tl/)
+- [Bahasa Indonesia](https://sumahostation.com/id/)
+- [မြန်မာ](https://sumahostation.com/my/)
+- [বাংলা](https://sumahostation.com/bn/)
+- [हिन्दी](https://sumahostation.com/hi/)
+- [Português](https://sumahostation.com/pt/)
+- [Español](https://sumahostation.com/es/)
+- [Français](https://sumahostation.com/fr/)
+
+## Related business / 関連ブランド
+
+- [スマホプライム大森店](https://shop.sumahostation.com/): 同じ運営会社の中古端末販売・買取ブランド。修理サイトとは役割が異なります。最新の販売価格・在庫はオンラインストアをご確認ください。
+
+## Sitemap
+
+- [XML sitemap](https://sumahostation.com/sitemap.xml): 公式の公開ページ一覧。
